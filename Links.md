@@ -1,3 +1,3 @@
 # Links
 
-https://johnresig.com/blog/learning-from-twitter/
+Learning from Twitter - https://johnresig.com/blog/learning-from-twitter/
