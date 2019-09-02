@@ -87,3 +87,60 @@ for(let i=0; i<odds.length; i++) {
     evens[i].style.backgroundColor = '#ccc'
 }
 ```
+
+## Traversing the DOM
+
+- Reference:  https://developer.mozilla.org/en-US/docs/Web/API/Document/querySelectorAll
+
+```js
+let itemLsit = document.querySelector("#items")
+
+#parentNode
+console.log(itemLsit.parentNode);
+itemLsit.parentNode.style.backgroundColor = "#f4f4f4"
+console.log(itemLsit.parentNode.parentNode.parentNode);
+
+#parentElement
+console.log(itemLsit.parentElement);
+itemLsit.parentElement.style.backgroundColor = "#f4f4f4"
+console.log(itemLsit.parentElement.parentElement.parentElement);
+```
+### ChildNodes
+
+console.log(itemLsit.childNodes);
+console.log(itemLsit.children);
+
+//FirstChild
+console.log(itemLsit.firstChild);
+
+//FirstElementChild
+console.log(itemLsit.firstElementChild);
+
+
+//lastChild
+console.log(itemLsit.lastChild);
+
+//LastElementChild
+console.log(itemLsit.lastElementChild);
+```
+
+Where childNodes - outputs linesbreaks and spaces as on object property.
+
+
+### nextSibling
+```js
+//nextSibling
+console.log(itemLsit.nextSibling);
+
+//nextElementSibling
+console.log(itemLsit.nextElementSibling)
+```
+
+### previousSibling
+```js
+//previousSibling
+console.log(itemLsit.previousSibling);
+
+//previousElementSibling
+console.log(itemLsit.previousElementSibling)
+```
