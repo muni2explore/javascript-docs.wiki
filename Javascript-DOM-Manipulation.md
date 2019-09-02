@@ -106,7 +106,7 @@ itemLsit.parentElement.style.backgroundColor = "#f4f4f4"
 console.log(itemLsit.parentElement.parentElement.parentElement);
 ```
 ### ChildNodes
-
+```js
 console.log(itemLsit.childNodes);
 console.log(itemLsit.children);
 
