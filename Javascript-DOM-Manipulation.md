@@ -144,3 +144,24 @@ console.log(itemLsit.previousSibling);
 //previousElementSibling
 console.log(itemLsit.previousElementSibling)
 ```
+
+## Create Element
+
+```js
+let div = document.createElement('div');
+
+div.className = "hello"
+div.id = "hello"
+
+div.setAttribute('title', "Hello Muni")
+
+let textNode = document.createTextNode("Hello Muni");
+
+//Add text to div
+div.appendChild(textNode)
+
+var container = document.querySelector("header .container");
+var h1 = document.querySelector("header h1");
+
+container.insertBefore(div, h1)
+````
