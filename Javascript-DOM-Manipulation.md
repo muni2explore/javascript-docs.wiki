@@ -165,3 +165,34 @@ var h1 = document.querySelector("header h1");
 
 container.insertBefore(div, h1)
 ````
+
+## Events
+
+```js
+
+var button = document.querySelector("#button");
+button.addEventListener("click", handleButtonClick);
+
+function handleButtonClick(e){
+    console.log(e);
+    console.log(e.target);
+    console.log(e.target.id);
+    console.log(e.target.className);
+    console.log(e.target.classList);
+     
+    console.log(e.clientX);
+    console.log(e.clientY);
+
+    console.log(e.offsetX);
+    console.log(e.offsetY);
+
+
+    console.log(e.altKey);
+    console.log(e.shiftKey);
+    console.log(e.ctrlKey);
+
+
+    console.log(e.type);
+}
+
+```
